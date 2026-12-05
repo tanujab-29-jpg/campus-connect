@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | CampusConnect</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+  <header><nav class="navbar dashboard-nav">
+    <a class="logo" href="dashboard.html">CampusConnect</a>
+    <div class="nav-user"><span id="studentName">Student</span><button id="logoutBtn" class="logout-btn">Logout</button></div>
+  </nav></header>
+  <main class="dashboard-wrap">
+    <section class="welcome-panel"><span class="eyebrow">STUDENT SPACE</span><h1>Welcome, <span id="welcomeName">Student</span>!</h1><p>Your campus community starts here.</p></section>
+    <section class="profile-panel"><h2>My Profile</h2><p id="profileInfo">Your student details will appear here.</p></section>
+    <section class="section dashboard-section"><h2>Your campus at a glance</h2>
+      <div class="dashboard-grid">
+        <article class="dashboard-card"><div class="feature-icon">📅</div><h3>Campus Events</h3><p>Discover upcoming college events.</p><a href="#events">Explore Events →</a></article>
+        <article class="dashboard-card"><div class="feature-icon">📚</div><h3>Study Materials</h3><p>Access learning resources and notes.</p><a href="#materials">View Materials →</a></article>
+        <article class="dashboard-card"><div class="feature-icon">👥</div><h3>Communities</h3><p>Connect with other students.</p><a href="#communities">Explore Clubs →</a></article>
+        <article class="dashboard-card"><div class="feature-icon">💬</div><h3>Discussion Forum</h3><p>Share ideas and discuss topics.</p><a href="#forum">Join Discussion →</a></article>
+        <article class="dashboard-card"><div class="feature-icon">📢</div><h3>Announcements</h3><p>Stay updated with campus news.</p><a href="#announcements">Read Updates →</a></article>
+        <article class="dashboard-card"><div class="feature-icon">🆘</div><h3>Student Help Desk</h3><p>Find support for common questions.</p><a href="#help">Get Help →</a></article>
+      </div>
+    </section>
+    <section id="events" class="content-panel"><h2>Campus Events</h2><p>Upcoming student activities will appear here.</p></section>
+    <section id="materials" class="content-panel"><h2>Study Materials</h2><p>Learning resources will appear here.</p></section>
+    <section id="communities" class="content-panel"><h2>Student Communities</h2><p>Explore your campus clubs and communities.</p></section>
+    <section id="forum" class="content-panel"><h2>Discussion Forum</h2><p>Connect and exchange ideas with students.</p></section>
+    <section id="announcements" class="content-panel"><h2>Announcements</h2><p>Important campus updates will appear here.</p></section>
+    <section id="help" class="content-panel"><h2>Student Help Desk</h2><p>Help desk information will appear here.</p></section>
+  </main>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

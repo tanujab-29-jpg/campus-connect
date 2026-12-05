@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect | Student Community</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a class="logo" href="index.html">CampusConnect</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="login.html" class="login-btn">Login</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">YOUR CAMPUS, ONE COMMUNITY</span>
+        <h1>Welcome to CampusConnect</h1>
+        <p>Connect, collaborate and grow together. Your campus community, all in one place.</p>
+        <a href="#features" class="main-btn">Explore Now</a>
+      </div>
+    </section>
+    <section class="about section" id="about">
+      <h2>About CampusConnect</h2>
+      <p>CampusConnect is a student community platform that brings students together to share knowledge, explore events and build meaningful connections.</p>
+    </section>
+    <section class="features section" id="features">
+      <h2>Everything campus, connected</h2>
+      <p class="section-intro">Discover the tools that make student life easier.</p>
+      <div class="feature-container">
+        <article class="feature-card"><div class="feature-icon">👥</div><h3>Student Community</h3><p>Connect and interact with fellow students.</p></article>
+        <article class="feature-card"><div class="feature-icon">📅</div><h3>Campus Events</h3><p>Discover upcoming college events.</p></article>
+        <article class="feature-card"><div class="feature-icon">📚</div><h3>Study Materials</h3><p>Share and access learning resources.</p></article>
+        <article class="feature-card"><div class="feature-icon">💬</div><h3>Discussion Forum</h3><p>Discuss ideas and solve doubts together.</p></article>
+      </div>
+    </section>
+    <section class="cta">
+      <h2>Be part of your campus community</h2>
+      <p>Create your student account and get connected.</p>
+      <a href="register.html" class="main-btn">Create an Account</a>
+    </section>
+  </main>
+  <footer id="contact"><p>© 2026 CampusConnect | Student Community Platform</p></footer>
+  <script src="js/script.js"></script>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+
+  import {
+    getAuth,
+    createUserWithEmailAndPassword,
+    signInWithEmailAndPassword,
+    signOut
+  } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyD8Z0g1X3e5F6G7H8I9J0K1L2M3N4O5P6Q",
+    authDomain: "campusconnect-12345.firebaseapp.com",
+    projectId: "campusconnect-12345",
+    storageBucket: "campusconnect-12345.appspot.com",
+    messagingSenderId: "123456789012",
+    appId: "1:123456789012:web:abcdef123456"
+  };
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+</script></body>
+</html>
