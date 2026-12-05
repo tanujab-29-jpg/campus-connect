@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CampusConnect
 
 A front-end Web Technology capstone starter project.
@@ -19,3 +20,6 @@ A front-end Web Technology capstone starter project.
 
 ## Important limitation
 This is a learning prototype. Registration data is stored in the current browser's `localStorage`; it is not a real multi-user authentication system and must not be used for real student data or production deployment. A production version needs a secure server, database, server-side password hashing, validation, and session management.
+=======
+# campus-connect
+>>>>>>> ae0a3135d7567834dd06cc249f83cdebc19e70f8
